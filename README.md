@@ -1,4 +1,4 @@
-![Logo](github.com_petumazo.png)
+![David Alvarez - SDET](github-banner.png)
 # David Alvarez
 
 ## SDET | Quality Engineering | Technical Leadership
