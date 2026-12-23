@@ -1,7 +1,5 @@
 ![David Alvarez - SDET](da-github-banner.png)
-# David Alvarez
-
-## SDET | Quality Engineering | Technical Leadership
+## About Me
 
 Software Development Engineer in Test with 4+ years
 of experience designing, building, and scaling test
