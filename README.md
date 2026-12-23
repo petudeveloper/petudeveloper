@@ -1,4 +1,4 @@
-![David Alvarez - SDET](github-banner.png)
+![David Alvarez - SDET](da-github-banner.png)
 # David Alvarez
 
 ## SDET | Quality Engineering | Technical Leadership
